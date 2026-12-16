@@ -36,3 +36,4 @@ Fourth-year technical university student focusing on **Data Analysis**, **Data E
 
 - LinkedIn: [yauheni-yemelyanenka](https://www.linkedin.com/in/yauheni-yemelyanenka/)
 - Email: `yauheniyemelyanenka@gmail.com`
+- Telegram: [https://t.me/yauhenkaaa]
