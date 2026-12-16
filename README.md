@@ -8,7 +8,7 @@
 
 **Data Analyst & aspiring Data Engineer** specializing in **Python · Pandas · SQL · Machine Learning**.
 
-Focused on building reproducible analytical workflows, statistical models, and credit-risk analytics (cohort analysis, NPL metrics, and portfolio evaluation). Committed to clean, reusable Python code, data-driven decision making, and continuous learning in data engineering and machine learning.
+Focused on building reproducible analytical workflows, data pipelines, statistical models, and credit-risk analytics (cohort analysis, NPL metrics, and portfolio evaluation). Committed to clean, reusable Python code, data-driven decision making, and continuous learning in data engineering and machine learning.
 
 ---
 
@@ -24,12 +24,13 @@ Focused on building reproducible analytical workflows, statistical models, and c
 
 **Tools & Environment**
 
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-**Additional:** Credit-Risk Analytics (NPL, Cohort Analysis) · Statistical Analysis & Variance Decomposition · Feature Selection & Clustering · Data Visualization (Matplotlib, Seaborn) · Panel Data Analysis · REST APIs
+**Additional:** Credit-Risk Analytics (NPL, Cohort Analysis) · Data Pipelines & ETL · Statistical Analysis & Variance Decomposition · Feature Selection & Clustering · Data Visualization (Matplotlib, Seaborn) · Panel Data Analysis · REST APIs
 
 ---
 
