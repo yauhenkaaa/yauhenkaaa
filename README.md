@@ -1,12 +1,12 @@
 # Yauheni Yemelyanenka
 
-### Data Analyst & ML Developer · Python • Pandas • SQL • Machine Learning
+### Data Analyst & Analytics Engineer · Python • Pandas • SQL • Airflow
 
 ---
 
 ## 👨‍💻 About Me
 
-**Data Analyst & aspiring Data Engineer** specializing in **Python · Pandas · SQL · Machine Learning**.
+**Data Analyst & aspiring Analytics Engineer** specializing in **Python · Pandas · SQL · Airflow**.
 
 Focused on building reproducible analytical workflows, data pipelines, statistical models, and credit-risk analytics (cohort analysis, NPL metrics, and portfolio evaluation). Committed to clean, reusable Python code, data-driven decision making, and continuous learning in data engineering and machine learning.
 
